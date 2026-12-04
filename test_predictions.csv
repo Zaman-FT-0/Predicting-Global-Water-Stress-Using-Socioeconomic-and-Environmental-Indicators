@@ -1,0 +1,34 @@
+Country,Water_Stress_Level,Predicted,Correct,Category_Gap
+Guatemala,Medium,Medium,True,0
+Bolivia,Low,Medium,False,1
+Myanmar,Medium,Medium,True,0
+Uruguay,Medium,Medium,True,0
+Saudi Arabia,High,High,True,0
+Republic of Congo,Low,Low,True,0
+Brunei,Low,Low,True,0
+Equatorial Guinea,Low,Low,True,0
+Albania,High,Medium,False,1
+Dominican Republic,Medium,High,False,1
+Montenegro,Medium,Medium,True,0
+Italy,High,Medium,False,1
+El Salvador,Medium,Medium,True,0
+Jordan,High,High,True,0
+Nicaragua,Medium,Medium,True,0
+Namibia,High,Low,False,2
+Kazakhstan,Medium,Medium,True,0
+Burundi,Medium,Low,False,1
+Ireland,Medium,Low,False,1
+Libya,High,High,True,0
+Mongolia,High,Medium,False,1
+Morocco,High,High,True,0
+Norway,Low,Low,True,0
+Bosnia and Herzegovina,Medium,Medium,True,0
+Australia,Medium,High,False,1
+Iraq,High,High,True,0
+Armenia,Medium,High,False,1
+Sweden,Low,Medium,False,1
+Ethiopia,Medium,Medium,True,0
+Tanzania,Medium,Low,False,1
+Malaysia,Medium,Low,False,1
+Greece,High,High,True,0
+Rwanda,Medium,Medium,True,0
